@@ -1,0 +1,31 @@
+# 实验归档元数据。记录报告中的工具显示值，不包含登录信息。
+# 本文件供阅读、比较，不作为 T3 Code 的原生导入配置。
+case_id: "001-course-board"
+run: "2026-12-29-t3-code"
+platform: "T3 Code"
+source: "experiments/001-course-board/pilot/2026-12-29-t3-code/report.md"
+baseline_commit: "74933a0c937de81a9a1e77cb6e4f3f97af8dfc58"
+coordinator:
+  provider: null
+  model: null
+delegation: "delegate_task"
+isolation: "git-worktree"
+workers:
+  - role: backend
+    provider: "Grok Build"
+    provider_id: "cursor"
+    model: "Grok 4.7"
+    model_id: "grok-4.7"
+    branch: "feature/backend"
+  - role: frontend
+    provider: "CodeBuddy"
+    provider_id: "acpRegistry_codebuddy"
+    model: "Kimi-K3.2-Flash"
+    model_id: "kimi-k3.2-flash"
+    branch: "feature/frontend"
+  - role: tests
+    provider: "CodeBuddy"
+    provider_id: "acpRegistry_codebuddy"
+    model: "Hy4.1 flash"
+    model_id: "hy4.1-flash"
+    branch: "feature/tests"

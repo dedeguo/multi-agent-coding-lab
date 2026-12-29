@@ -1,0 +1,32 @@
+# 本地实验工作树、临时输出和未脱敏的日志
+/workspace/
+/.local/
+/raw-logs/
+*.log
+
+# 私有配置与凭据
+.env
+.env.*
+!.env.example
+*.local.yaml
+*.local.yml
+*.pem
+*.key
+*.p12
+
+# IDE 与系统文件
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Java / Node.js / Python 构建产物
+target/
+.gradle/
+*.class
+node_modules/
+dist/
+__pycache__/
+.venv/
+*.py[cod]
